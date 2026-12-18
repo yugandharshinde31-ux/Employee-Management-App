@@ -1,0 +1,31 @@
+# React dependencies
+node_modules/
+dist/
+build/
+
+# Java and Maven
+target/
+*.class
+
+# Passwords and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# IDE settings
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Duplicate backend
+/employee_management_app copy/
